@@ -1,0 +1,75 @@
+{
+ "_comment": "Scheduled macro releases (risk-filter block window -5..+10 min; P7 event study). FOMC dates parsed from the official Federal Reserve calendar. CPI / NFP times not yet included: bls.gov blocks automated access (HTTP 403) \u2014 add them from the official BLS schedule. No dates are fabricated.",
+ "events": [
+  {
+   "title": "FOMC statement (2025 June 17-18)",
+   "ts_utc": "2025-06-18T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2025 July 29-30)",
+   "ts_utc": "2025-07-30T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2025 September 16-17)",
+   "ts_utc": "2025-09-17T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2025 October 28-29)",
+   "ts_utc": "2025-10-29T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2025 December 9-10)",
+   "ts_utc": "2025-12-10T19:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 January 27-28)",
+   "ts_utc": "2026-01-28T19:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 March 17-18)",
+   "ts_utc": "2026-03-18T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 April 28-29)",
+   "ts_utc": "2026-04-29T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 June 16-17)",
+   "ts_utc": "2026-06-17T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 July 28-29)",
+   "ts_utc": "2026-07-29T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 September 15-16)",
+   "ts_utc": "2026-09-16T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 October 27-28)",
+   "ts_utc": "2026-10-28T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2026 December 8-9)",
+   "ts_utc": "2026-12-09T19:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "FOMC statement (2027 January 26-27)",
+   "ts_utc": "2027-01-27T19:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ]
+}

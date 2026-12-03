@@ -1,0 +1,6 @@
+{
+  "id": "H3", "family": "volatility-recalibration", "title": "Time-to-expiry and regime volatility scaling (input to H2 only)",
+  "status_note": "DRAFT. Not traded or tested on its own; only enters through H2.",
+  "rule": "sigma scaled by tau-bucket (60/30/15/5 min) and regime factors fitted on pre-lockbox walk-forward folds",
+  "primary_metric": "out-of-sample log loss vs official outcomes (no trading claim)"
+}

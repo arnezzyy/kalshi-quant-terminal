@@ -1,0 +1,8 @@
+{
+  "id": "H1", "family": "favourite-longshot-maker", "title": "Maker bids on the favoured side (forward shadow only)",
+  "status_note": "DRAFT. X0 showed taker purchases of favourites at the ask are only break-even, so the taker form is dropped. Maker fills cannot be simulated from 1-minute candles; tested only on our own order-book archive going forward.",
+  "rule": "post a resting bid one tick inside the ask on the side priced 0.85-0.97 when the calibrated probability exceeds bid + maker fee + 1c; record hypothetical fills from archived trades/deltas (queue-position-conservative)",
+  "data_roles": {"forward": "own order-book archive from freeze date"},
+  "primary_metric": "realized net edge per filled contract incl. adverse selection (5-min markout)",
+  "abandon_if": ["30-day markout-adjusted edge < 0", "fill rate too low to reach 300 event-hours in 120 days"]
+}

@@ -1,0 +1,23 @@
+{
+  "_doc": "Stage 2 acceptance thresholds (approved plan). Frozen into the registry (sha256) before any test-fold or lockbox evaluation; evaluation refuses to run if this file changes afterwards.",
+  "strategy": {
+    "min_oos_days": 90,
+    "min_traded_event_hours": 300,
+    "ci_level": 0.95,
+    "max_ece": 0.02,
+    "min_realized_edge_fraction": 0.5,
+    "min_profit_factor": 1.15,
+    "min_positive_fold_share": 0.6,
+    "drop_top_event_fraction": 0.01,
+    "max_drawdown_frac": 0.10,
+    "spa_alpha": 0.05,
+    "max_single_event_share": 0.05
+  },
+  "volatility": {
+    "baseline": "realized_60m",
+    "dm_alpha": 0.05,
+    "bias_ratio_range": [0.9, 1.1]
+  },
+  "walk_forward": {"train_days": 60, "validate_days": 14, "test_days": 14, "step_days": 14, "embargo_hours": 1, "lockbox_days": 30},
+  "forward": {"min_shadow_days": 14, "predictive_interval": 0.90}
+}

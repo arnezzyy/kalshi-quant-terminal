@@ -1,0 +1,24 @@
+# secrets
+.env
+.env.*
+!.env.example
+keys/
+*.pem
+*.key
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# data
+data/
+*.db
+*.db-wal
+*.db-shm
+# node
+node_modules/
+.next/
+out/
+.DS_Store
+# local tool config
+.claude/

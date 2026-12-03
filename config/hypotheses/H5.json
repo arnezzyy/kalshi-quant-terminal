@@ -1,0 +1,8 @@
+{
+  "id": "H5", "family": "order-book-imbalance", "title": "Top-of-book imbalance as a maker signal (forward shadow only)",
+  "status_note": "DRAFT. The development effect (~0.3c) is far below the typical spread, so taker use is excluded.",
+  "rule": "record imbalance-conditioned maker quotes and their markouts; no taker entries",
+  "data_roles": {"forward": "own order-book archive"},
+  "primary_metric": "5-min markout of hypothetical maker fills net of maker fee",
+  "abandon_if": ["30-day markout lower bound <= 0"]
+}

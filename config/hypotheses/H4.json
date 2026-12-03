@@ -1,0 +1,8 @@
+{
+  "id": "H4", "family": "macro-event-tails", "title": "Scheduled macro-release tail pricing (forward only)",
+  "status_note": "DRAFT. The lockbox-period CF index was already used in a descriptive FOMC study, so H4 is forward-only.",
+  "rule": "within [-15, +45] minutes of FOMC/CPI/NFP releases, buy far-from-the-money contracts only where ask + fee < event-adjusted conservative probability",
+  "data_roles": {"forward": "events after freeze date (~3/month)"},
+  "primary_metric": "realized net edge per contract at the ask",
+  "abandon_if": ["fewer than 30 qualifying events in 6 months", "edge lower bound <= 0 at review"]
+}
